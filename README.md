@@ -101,3 +101,7 @@ This program is free software: you can redistribute it and/or modify it under th
 terms of the GNU GPL v3. It is distributed WITHOUT ANY WARRANTY. The original work
 is Copyright © Michał Szymaniak; modifications in this fork are Copyright © the
 fork contributors, released under the same GPLv3.
+
+---
+
+This project is completely free and open-source. If you enjoy it and feel like buying me a coffee, you can optionally tip on [Ko-fi](https://ko-fi.com/neck0l) — zero pressure.
